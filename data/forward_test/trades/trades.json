@@ -20734,5 +20734,53 @@
     "quantity": 116.41443538998836,
     "pnl": -465.65774155995496,
     "status": "CLOSED"
+  },
+  {
+    "ticker": "5871",
+    "signal_name": "long_oversold_rebound",
+    "direction": "LONG",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry_price": 1093.0,
+    "exit_date": "2026-12-01",
+    "exit_price": 1106.0,
+    "trade_return": 0.011893870082342106,
+    "cost_bps": 30.0,
+    "notional": 100000.0,
+    "quantity": 91.49130832570906,
+    "pnl": 1189.3870082342107,
+    "status": "CLOSED"
+  },
+  {
+    "ticker": "7775",
+    "signal_name": "long_oversold_rebound",
+    "direction": "LONG",
+    "signal_date": "2026-11-26",
+    "entry_date": "2026-11-27",
+    "entry_price": 402.0,
+    "exit_date": "2026-12-03",
+    "exit_price": 403.0,
+    "trade_return": 0.0024875621890547706,
+    "cost_bps": 30.0,
+    "notional": 100000.0,
+    "quantity": 248.75621890547265,
+    "pnl": 248.75621890547706,
+    "status": "CLOSED"
+  },
+  {
+    "ticker": "7779",
+    "signal_name": "long_oversold_rebound",
+    "direction": "LONG",
+    "signal_date": "2026-11-26",
+    "entry_date": "2026-11-27",
+    "entry_price": 167.0,
+    "exit_date": "2026-12-03",
+    "exit_price": 174.0,
+    "trade_return": 0.041916167664670656,
+    "cost_bps": 30.0,
+    "notional": 100000.0,
+    "quantity": 598.8023952095808,
+    "pnl": 4191.616766467066,
+    "status": "CLOSED"
   }
 ]

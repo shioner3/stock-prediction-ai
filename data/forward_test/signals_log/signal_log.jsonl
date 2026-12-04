@@ -2314,3 +2314,5 @@
 {"ticker": "9872", "signal_date": "2026-11-30", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 10.0, "regime": "BEAR", "logged_at": "2026-12-03T15:03:32.012313"}
 {"ticker": "9872", "signal_date": "2026-12-02", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 16.0, "regime": "BEAR", "logged_at": "2026-12-03T15:03:32.012318"}
 {"ticker": "9872", "signal_date": "2026-12-03", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 16.0, "regime": "NEUTRAL", "logged_at": "2026-12-03T15:03:32.012323"}
+{"ticker": "5871", "signal_date": "2026-11-24", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 11.0, "regime": "BEAR", "logged_at": "2026-12-04T20:53:08.413140"}
+{"ticker": "5871", "signal_date": "2026-11-25", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 11.0, "regime": "BEAR", "logged_at": "2026-12-04T20:53:08.413162"}
