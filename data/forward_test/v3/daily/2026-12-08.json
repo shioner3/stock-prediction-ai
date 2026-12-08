@@ -1,7 +1,7 @@
 {
   "run_date": "2026-12-08",
-  "universe_size": 2747,
-  "prediction_entries_built": 43952,
-  "prediction_entries_new": 43952,
-  "realized_return_entries_new": 117608
+  "universe_size": 2791,
+  "prediction_entries_built": 44656,
+  "prediction_entries_new": 704,
+  "realized_return_entries_new": 632
 }
