@@ -2518,3 +2518,12 @@
 {"ticker": "9467", "signal_date": "2026-12-15", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 33.0, "regime": "BEAR", "logged_at": "2026-12-15T10:02:27.787057"}
 {"ticker": "9514", "signal_date": "2026-12-14", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 22.0, "regime": "NEUTRAL", "logged_at": "2026-12-15T10:02:27.816793"}
 {"ticker": "9563", "signal_date": "2026-11-26", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 5.0, "regime": "BEAR", "logged_at": "2026-12-15T10:02:27.861477"}
+{"ticker": "1905", "signal_date": "2026-11-09", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 35.0, "regime": "BEAR", "logged_at": "2026-12-16T06:01:51.971967"}
+{"ticker": "206A", "signal_date": "2026-12-16", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 28.0, "regime": "BEAR", "logged_at": "2026-12-16T06:01:52.099964"}
+{"ticker": "2722", "signal_date": "2026-12-16", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 14.0, "regime": "BEAR", "logged_at": "2026-12-16T06:01:52.582651"}
+{"ticker": "3131", "signal_date": "2026-11-09", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 5.0, "regime": "BEAR", "logged_at": "2026-12-16T06:01:52.952461"}
+{"ticker": "3193", "signal_date": "2026-12-16", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 20.0, "regime": "BEAR", "logged_at": "2026-12-16T06:01:53.045988"}
+{"ticker": "3962", "signal_date": "2026-12-16", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 15.0, "regime": "BEAR", "logged_at": "2026-12-16T06:01:53.817566"}
+{"ticker": "5858", "signal_date": "2026-12-16", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 30.0, "regime": "BEAR", "logged_at": "2026-12-16T06:01:55.548553"}
+{"ticker": "5951", "signal_date": "2026-12-16", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 23.0, "regime": "BEAR", "logged_at": "2026-12-16T06:01:55.622997"}
+{"ticker": "7114", "signal_date": "2026-12-16", "direction": "LONG", "signal_name": "long_oversold_rebound", "total_score": 24.0, "regime": "BEAR", "logged_at": "2026-12-16T06:01:57.085502"}
