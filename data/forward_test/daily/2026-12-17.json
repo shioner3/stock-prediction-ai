@@ -1,0 +1,257 @@
+{
+  "run_date": "2026-12-17",
+  "universe_candidate_count": 3696,
+  "fetch_success": 3606,
+  "fetch_partial": 90,
+  "fetch_failed": 0,
+  "final_universe_count": 2883,
+  "new_signal_log_entries": [
+    {
+      "ticker": "3350",
+      "signal_date": "2026-12-16",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 1.0,
+      "regime": "BEAR",
+      "logged_at": "2026-12-17T18:08:11.466499"
+    },
+    {
+      "ticker": "3440",
+      "signal_date": "2026-10-20",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 21.0,
+      "regime": "NEUTRAL",
+      "logged_at": "2026-12-17T18:08:11.533514"
+    },
+    {
+      "ticker": "3933",
+      "signal_date": "2026-11-02",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 27.0,
+      "regime": "NEUTRAL",
+      "logged_at": "2026-12-17T18:08:11.844780"
+    },
+    {
+      "ticker": "4125",
+      "signal_date": "2026-11-26",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 0.0,
+      "regime": "BEAR",
+      "logged_at": "2026-12-17T18:08:11.991795"
+    },
+    {
+      "ticker": "438A",
+      "signal_date": "2026-12-16",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 12.0,
+      "regime": "BEAR",
+      "logged_at": "2026-12-17T18:08:12.152956"
+    },
+    {
+      "ticker": "6176",
+      "signal_date": "2026-12-16",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 23.0,
+      "regime": "BEAR",
+      "logged_at": "2026-12-17T18:08:13.127361"
+    },
+    {
+      "ticker": "7501",
+      "signal_date": "2026-11-25",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 16.0,
+      "regime": "BEAR",
+      "logged_at": "2026-12-17T18:08:14.147863"
+    },
+    {
+      "ticker": "7501",
+      "signal_date": "2026-12-03",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 10.0,
+      "regime": "NEUTRAL",
+      "logged_at": "2026-12-17T18:08:14.147875"
+    },
+    {
+      "ticker": "7501",
+      "signal_date": "2026-12-04",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 10.0,
+      "regime": "NEUTRAL",
+      "logged_at": "2026-12-17T18:08:14.147878"
+    },
+    {
+      "ticker": "9780",
+      "signal_date": "2026-11-09",
+      "direction": "LONG",
+      "signal_name": "long_oversold_rebound",
+      "total_score": 27.0,
+      "regime": "BEAR",
+      "logged_at": "2026-12-17T18:08:15.152591"
+    }
+  ],
+  "new_closed_positions": [
+    {
+      "ticker": "3440",
+      "signal_name": "long_oversold_rebound",
+      "direction": "LONG",
+      "signal_date": "2026-10-20",
+      "entry_date": "2026-10-21",
+      "entry_price": 780.0,
+      "exit_date": "2026-10-27",
+      "exit_price": 810.0,
+      "trade_return": 0.03846153846153855,
+      "cost_bps": 30.0,
+      "notional": 100000.0,
+      "quantity": 128.2051282051282,
+      "pnl": 3846.153846153855,
+      "status": "CLOSED"
+    },
+    {
+      "ticker": "3933",
+      "signal_name": "long_oversold_rebound",
+      "direction": "LONG",
+      "signal_date": "2026-11-02",
+      "entry_date": "2026-11-04",
+      "entry_price": 470.0,
+      "exit_date": "2026-11-10",
+      "exit_price": 476.0,
+      "trade_return": 0.012765957446808418,
+      "cost_bps": 30.0,
+      "notional": 100000.0,
+      "quantity": 212.7659574468085,
+      "pnl": 1276.5957446808418,
+      "status": "CLOSED"
+    },
+    {
+      "ticker": "4125",
+      "signal_name": "long_oversold_rebound",
+      "direction": "LONG",
+      "signal_date": "2026-11-24",
+      "entry_date": "2026-11-25",
+      "entry_price": 2300.0,
+      "exit_date": "2026-12-01",
+      "exit_price": 2407.0,
+      "trade_return": 0.04652173913043489,
+      "cost_bps": 30.0,
+      "notional": 100000.0,
+      "quantity": 43.47826086956522,
+      "pnl": 4652.173913043489,
+      "status": "CLOSED"
+    },
+    {
+      "ticker": "7120",
+      "signal_name": "long_oversold_rebound",
+      "direction": "LONG",
+      "signal_date": "2026-11-19",
+      "entry_date": "2026-11-20",
+      "entry_price": 791.0,
+      "exit_date": "2026-11-27",
+      "exit_price": 783.0,
+      "trade_return": -0.010113780025284402,
+      "cost_bps": 30.0,
+      "notional": 100000.0,
+      "quantity": 126.42225031605562,
+      "pnl": -1011.3780025284402,
+      "status": "CLOSED"
+    },
+    {
+      "ticker": "7501",
+      "signal_name": "long_oversold_rebound",
+      "direction": "LONG",
+      "signal_date": "2026-11-25",
+      "entry_date": "2026-11-26",
+      "entry_price": 1261.0,
+      "exit_date": "2026-12-02",
+      "exit_price": 1105.0,
+      "trade_return": -0.12371134020618557,
+      "cost_bps": 30.0,
+      "notional": 100000.0,
+      "quantity": 79.30214115781126,
+      "pnl": -12371.134020618558,
+      "status": "CLOSED"
+    },
+    {
+      "ticker": "7501",
+      "signal_name": "long_oversold_rebound",
+      "direction": "LONG",
+      "signal_date": "2026-12-03",
+      "entry_date": "2026-12-04",
+      "entry_price": 1102.0,
+      "exit_date": "2026-12-10",
+      "exit_price": 1101.0,
+      "trade_return": -0.0009074410163338875,
+      "cost_bps": 30.0,
+      "notional": 100000.0,
+      "quantity": 90.74410163339383,
+      "pnl": -90.74410163338875,
+      "status": "CLOSED"
+    },
+    {
+      "ticker": "9780",
+      "signal_name": "long_oversold_rebound",
+      "direction": "LONG",
+      "signal_date": "2026-11-09",
+      "entry_date": "2026-11-10",
+      "entry_price": 995.0,
+      "exit_date": "2026-11-16",
+      "exit_price": 1008.0,
+      "trade_return": 0.01306532663316573,
+      "cost_bps": 30.0,
+      "notional": 100000.0,
+      "quantity": 100.50251256281408,
+      "pnl": 1306.532663316573,
+      "status": "CLOSED"
+    }
+  ],
+  "open_positions": [],
+  "portfolio_equity": 10010373.139046665,
+  "portfolio_realized_pnl": 10373.139046665203,
+  "portfolio_unrealized_pnl": 0,
+  "data_integrity_issues": {
+    "3676": {
+      "ticker": "3676",
+      "issues": [],
+      "is_stale": true,
+      "latest_date": "2026-12-11",
+      "expected_date": "2026-12-17"
+    },
+    "4464": {
+      "ticker": "4464",
+      "issues": [],
+      "is_stale": true,
+      "latest_date": "2026-12-16",
+      "expected_date": "2026-12-17"
+    },
+    "7521": {
+      "ticker": "7521",
+      "issues": [],
+      "is_stale": true,
+      "latest_date": "2026-12-16",
+      "expected_date": "2026-12-17"
+    },
+    "9428": {
+      "ticker": "9428",
+      "issues": [],
+      "is_stale": true,
+      "latest_date": "2026-12-16",
+      "expected_date": "2026-12-17"
+    }
+  },
+  "trading_integrity": {
+    "duplicate_keys": [],
+    "impossible_entries": [],
+    "impossible_exits": [],
+    "non_positive_prices": []
+  },
+  "strategy_hash_unchanged": true,
+  "strategy_hash_mismatches": [],
+  "performance_log_written": true
+}
